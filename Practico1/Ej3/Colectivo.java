@@ -1,10 +1,14 @@
 package Practico1.Ej3;
+import Practico3.Ej2.Frecuencia;
+import java.util.Date;
 
-public class Colectivo {
+public class Colectivo implements Frecuencia {
     private String patente;
     private String modelo;
     private int cantPasajeros;
     private double kilometraje;
+    private int millas;
+    private Date fechaUltimoViaje;
 
     public Colectivo(String patente, String modelo, int cantPasajeros){
         this.patente = patente;
@@ -26,4 +30,12 @@ public class Colectivo {
     public void updateKms(double kms){
         this.kilometraje += kms;
     }
+
+    public int millas(){
+        return this.millas;
+    }
+    public Date ultimoViaje(){
+        return this.fechaUltimoViaje;
+    }
+    
 }
